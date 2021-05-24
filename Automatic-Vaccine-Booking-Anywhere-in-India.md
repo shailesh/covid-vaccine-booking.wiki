@@ -14,3 +14,5 @@ Note:
 2. Keep refresh frequency to 7 seconds or more to save from requests being blocked from Cowin
 
 Please Sponsor [here](https://www.buymeacoffee.com/shailes), if you were able to book one. This would be donated to Milap 
+
+# **Do not run if no bookings. Find the pattern of centers uploading slots and try to run within that time frame. This will then save the Cowin server from bombarding.**
